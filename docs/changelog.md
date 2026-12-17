@@ -4,10 +4,12 @@
 
 # Changelog
 
-## Unreleased
+## 0.80.0 (January 2027)
 
 - Preserve evolution time and Pauli qubit order when converting PauliEvolutionGate.
 - Preserve native diagonal operations in both circuit converters, including qubit order and classical conditions.
+- Update minimum qiskit version to 2.6
+- Update minimum qiskit-ibm-runtime version to 0.52.1
 
 ## 0.79.0 (October 2026)
 
