@@ -868,7 +868,7 @@ class AerDensityMatrixBackend(_AerBaseBackend):
                 if not self._has_arch
                 else characterisation.architecture
             ),
-            gate_set=_tket_gate_set_from_qiskit_backend(self._qiskit_backend),
+            gate_set=gate_set,
             supports_midcircuit_measurement=True,
             supports_reset=True,
             supports_fast_feedforward=True,

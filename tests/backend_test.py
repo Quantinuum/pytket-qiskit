@@ -1493,6 +1493,18 @@ def test_ibmq_local_emulator(
     assert sum(c0 != c1 for c0, c1 in counts) < 25
 
 
+# https://github.com/Quantinuum/pytket-qiskit/issues/561
+@pytest.mark.skipif(not have_aer(), reason="qiskit_aer not installed")
+def test_density_matrix_backend_gate_set() -> None:
+    gate_set = AerDensityMatrixBackend().backend_info.gate_set
+    assert {
+        OpType.Measure,
+        OpType.Barrier,
+        OpType.Reset,
+        OpType.RangePredicate,
+    } <= gate_set
+
+
 # https://github.com/Quantinuum/pytket-qiskit/issues/231
 @pytest.mark.skipif(not have_aer(), reason="qiskit_aer not installed")
 def test_noiseless_density_matrix_simulation() -> None:
