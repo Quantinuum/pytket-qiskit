@@ -8,6 +8,7 @@
 
 - Preserve evolution time and Pauli qubit order when converting PauliEvolutionGate.
 - Preserve native diagonal operations in both circuit converters, including qubit order and classical conditions.
+- Include all supported special operations, such as `RangePredicate`, in the gate set of `AerDensityMatrixBackend`.
 
 ## 0.79.0 (October 2026)
 
